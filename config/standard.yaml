@@ -1,0 +1,10 @@
+profile: standard
+seed: 42
+epochs: 14
+patience: 4
+hidden: 48
+batch: 256
+learning_rate: 0.001
+threads: 4
+models: [lstm, gru, logistic, dummy, forest, xgboost]
+horizons: [2, 4, 6, 8]

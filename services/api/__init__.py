@@ -1,0 +1,1 @@
+"""SAEWS local REST service."""

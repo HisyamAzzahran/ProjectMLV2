@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+.next/
+__pycache__/
+.pytest_cache/
+.env
+*.tsbuildinfo
+*.tmp
+.playwright/
+playwright-report/
+test-results/
+data/raw/
+data/processed/
+data/local/
+artifacts/
+logs/
+.saews-skill-source

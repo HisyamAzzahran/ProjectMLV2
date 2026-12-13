@@ -1,0 +1,10 @@
+.agents
+.venv
+apps
+artifacts
+data
+docs
+design
+logs
+outputs
+**/__pycache__

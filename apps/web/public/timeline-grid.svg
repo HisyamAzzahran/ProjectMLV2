@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" fill="none">
+<defs><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" stroke="#92d5d2" stroke-opacity=".15"/></pattern><linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".42" stop-color="#fff"/></linearGradient><mask id="mask"><rect width="720" height="240" fill="url(#fade)"/></mask></defs>
+<g mask="url(#mask)"><path fill="url(#grid)" d="M0 0h720v240H0z"/><path d="m-2 220 102-9 113-49 92 10 116-49 95 19 100-45 112-23v166H-2z" fill="#36bda8" fill-opacity=".12"/>
+<path d="m-2 220 102-9 113-49 92 10 116-49 95 19 100-45 112-23" stroke="#5be1be" stroke-opacity=".74" stroke-width="2"/>
+<path d="m-2 235 104-12 111-28 92-6 116-26 95 11 100-28 112-28M7 185l93-11 113-31 92 5 116-31 95 13 100-49 112-21" stroke="#87e5dc" stroke-opacity=".30" stroke-dasharray="4 7"/>
+<g fill="#a8f9de"><circle cx="213" cy="162" r="3.5"/><circle cx="305" cy="172" r="3.5"/><circle cx="421" cy="123" r="4"/><circle cx="516" cy="142" r="4"/><circle cx="616" cy="97" r="4.5"/></g><circle cx="616" cy="97" r="10" stroke="#83eccb" stroke-opacity=".46"/></g></svg>
